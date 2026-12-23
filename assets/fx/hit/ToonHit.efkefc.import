@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://c6utjw4nx3kpt"
+path="res://.godot/imported/ToonHit.efkefc-0eab93e0868d9cbb843137cf7100c75c.res"
+
+[deps]
+
+source_file="res://assets/fx/hit/ToonHit.efkefc"
+dest_files=["res://.godot/imported/ToonHit.efkefc-0eab93e0868d9cbb843137cf7100c75c.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

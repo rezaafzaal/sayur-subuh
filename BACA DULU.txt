@@ -1,0 +1,84 @@
+SAYUR SUBUH
+Bawa pikap penuh sayur dari gunung ke pasar sebelum jam 5 pagi. 1-4 pemain.
+
+MULAI
+1. Ekstrak semua isi zip ke satu folder biasa, misalnya di Documents.
+   Jangan di Program Files, nanti tombol update tidak bisa bekerja.
+2. Buka SayurSubuh.exe.
+   Kalau Windows menampilkan layar biru "Windows protected your PC",
+   klik More info, lalu Run anyway. Itu muncul karena game ini belum
+   punya tanda tangan digital.
+
+VERSI BARU
+Kalau ada versi baru, tombol Update muncul di kanan atas menu. Klik
+sekali: game mengunduhnya, memasangnya, lalu terbuka lagi sendiri.
+Progres tidak hilang. Semua versi juga ada di
+https://github.com/rezaafzaal/sayur-subuh/releases/latest
+
+TIGA PERAN
+Sopir         Melihat dari balik kaca, cuma jalan yang kelihatan.
+              Tidak tahu ada yang jatuh atau tidak. Dengarkan kernet.
+Penjaga bak   Mengencangkan tiga tali yang terus kendur, menyelamatkan
+              sayur yang goyang (tanda !), menepuk monyet dan bara api.
+Kernet        Bergelantung di samping. Membaca jalan di depan lalu
+              teriak ke sopir, menyorot lampu, dan menjaring sayur jatuh.
+Kalau pemainnya kurang dari tiga, Asep dan Ujang mengisi yang kosong.
+
+ENAM JALAN
+Kelok Kebun Teh    tikungan berputar dan hutan monyet
+Tanjakan Jantungan pelankan sebelum puncak, dan lompati jembatan putus
+Pesisir Angin      angin menyeret pikap, ombak naik ke jalan
+Rimba Lumpur       jangan berhenti di lumpur, dua sungai berarus
+Kota Subuh         kereta, lampu merah, banjir, jalanan ramai
+Lereng Merapi      awan panas mengejar dari belakang, batu api berjatuhan
+Seminggu berisi 7 hari. Mau langsung ke satu jalan? Klik "Pilih
+jalan" di menu. Tingkatnya ada Santai, Normal, dan Edan.
+
+PIKAP RUSAK ATAU KEJEBAK
+Nabrak kekencengan: semua terlempar turun. Pompa dongkrak, ganti ban,
+benerin mesin, lalu naik lagi. Kejebak lumpur: dorong dari belakang.
+Semua pakai tombol E, tekan saat jarumnya di warna hijau.
+
+MAIN BARENG
+Satu WiFi
+  Satu orang klik "Buat ruang". Yang lain membuka game yang sama, dan
+  ruangnya muncul di menu mereka. Kalau tidak muncul, ketik alamat yang
+  tampil di layar tuan rumah.
+  Saat Windows meminta izin firewall, pilih Allow (jaringan privat).
+
+Beda tempat
+  Tuan rumah klik "Buat ruang", lalu "Buka untuk teman beda tempat".
+  Tunggu alamat berakhiran trycloudflare.com, klik Salin, kirim ke teman.
+  Teman menempelkannya di "Alamat ruang teman", lalu klik Gabung.
+  Alamatnya berubah setiap kali ruang dibuka.
+
+Semua pemain sebaiknya memakai versi yang sama. Nomornya ada di bawah
+menu.
+Sopir paling enak dipegang tuan rumah, karena setirnya tanpa jeda.
+
+TOMBOL
+Sopir         W A S D  gas, setir, rem     Spasi  rem tangan
+              H  telolet    Mouse  menoleh    T  minta didorong
+Penjaga bak   W A S D  jalan   E  tarik tali saat jarum di hijau
+              Spasi  tahan: pegangan   Klik kiri  tepuk
+              Q  gendong atau taruh barang
+Kernet        1 kiri  2 kanan  3 loncat  4 rem  5 gas  (teriak ke sopir)
+              Mouse  arah lampu   Klik kiri  jaring   Q  pindah sisi
+              A D  condongkan badan   Spasi  tahan: pegangan
+Di jalan      E  angkat, perbaiki, dorong   Shift  lari   R  ojek
+              T  panggil montir (bayar)
+Semua         F  naik/turun   G  tukar peran   1-5  teriak
+              Esc  jeda   F11  layar penuh
+
+KALAU PATAH-PATAH
+Tekan Esc, ganti Grafis ke Sedang atau Rendah.
+
+SIMPANAN
+Progres minggu ini tersimpan otomatis di komputer tuan rumah.
+
+ISI FOLDER
+SayurSubuh.exe, SayurSubuh.pck, dan dua file .dll wajib ada di folder
+yang sama. cloudflared.exe hanya dipakai untuk "teman beda tempat".
+Kalau cuma main satu WiFi, file itu boleh dihapus.
+
+Lisensi komponen ada di folder lisensi.

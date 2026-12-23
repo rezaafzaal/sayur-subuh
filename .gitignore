@@ -1,0 +1,8 @@
+.godot/
+/ekspor/windows/*
+/ekspor/linux/*
+/ekspor/rilis/
+!/ekspor/*/.gdignore
+/cloudflared.exe
+__pycache__/
+sumber/*.png

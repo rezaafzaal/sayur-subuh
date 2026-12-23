@@ -1,0 +1,12 @@
+KOMPONEN DAN LISENSI
+
+Godot Engine 4.5.1          MIT                 godot.txt, godot_copyright.txt
+  termasuk Jolt Physics (MIT) dan Recast (zlib)
+Terrain3D 1.1.0             MIT                 terrain3d.txt
+Effekseer for Godot 4       MIT                 effekseer.txt
+  termasuk contoh efek ToonHit dan Simple Turbulence Fireworks
+Font Lilita One             SIL OFL 1.1         lilita_OFL.txt
+Font Nunito                 SIL OFL 1.1         nunito_OFL.txt
+cloudflared                 Apache License 2.0  cloudflared.txt
+
+Model, peta, tekstur, musik, dan efek suara dibuat khusus untuk game ini.
